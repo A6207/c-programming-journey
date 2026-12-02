@@ -39,15 +39,17 @@ The examples below use GCC. Use the C compiler configured on your system.
 On Windows PowerShell:
 
 ~~~powershell
- gcc source.c -o program.exe
- ./program.exe
+New-Item -ItemType Directory -Force build | Out-Null
+gcc source.c -o build/program.exe
+.\build\program.exe
 ~~~
 
 On Linux or macOS:
 
 ~~~sh
-gcc source.c -o program
-./program
+mkdir -p build
+gcc source.c -o build/program
+./build/program
 ~~~
 
 ## Goals
