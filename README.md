@@ -6,7 +6,7 @@ A hands-on record of my progress as I learn C programming, from the first progra
 
 | Stage | Topic | Status |
 | --- | --- | --- |
-| Day 01 | Introduction to C | Completed locally; original programs to be added |
+| Day 01 | Introduction to C | Completed; four original programs added |
 | Day 02 | Variables and data types | Planned |
 | Day 03 | Input and output | Planned |
 | Day 04 | Operators and expressions | Planned |
@@ -30,7 +30,7 @@ Each program will have a descriptive filename and a short note when extra contex
 
 ## Current progress
 
-Day 1 is complete in my local VS Code workspace. The four original source files have not been added yet; they will be placed in Day-01-Introduction/ when available. No sample or placeholder program files are included.
+Day 1 is complete, with all four original source files committed under `Day-01-Introduction/`: `01_basic.c`, `02_basic.c`, `03_basic.c`, and `04_basic.c`. No sample or placeholder programs were added.
 
 ## Build and run
 
